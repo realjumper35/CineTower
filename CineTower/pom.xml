@@ -68,6 +68,17 @@
             <artifactId>spring-boot-starter-webmvc-test</artifactId>
             <scope>test</scope>
         </dependency>
+        <!-- Tests d'architecture (ArchitectureTest) : la règle « domaine pur »
+             (D-002) vérifiée à chaque build. Absente de la BOM de Boot, d'où la
+             version explicite. On n'utilise que le cœur, pas le moteur JUnit
+             d'ArchUnit : un @Test ordinaire suffit et évite de dépendre de sa
+             compatibilité avec JUnit 6. -->
+        <dependency>
+            <groupId>com.tngtech.archunit</groupId>
+            <artifactId>archunit</artifactId>
+            <version>1.5.1</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>

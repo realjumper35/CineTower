@@ -40,6 +40,24 @@ feuille de route en tranche verticale, dans l'ordre des sous-étapes de
 - Un choix réversible se tranche en codant ; on ne s'arrête que sur
   l'irréversible (schéma, identifiants, URL envoyées par courriel).
 
+### Qui écrit quoi (convenu le 2026-12-15)
+
+Le but n'est pas que Yohan tape tout, mais qu'il sache **juger** tout le code
+du dépôt. On découpe par valeur d'apprentissage :
+
+| Zone | Qui écrit | Périmètre |
+|---|---|---|
+| **A — cœur** | Yohan. Claude relit comme une revue de PR : il commente, il ne réécrit pas. | Domaine pur, diff, règles métier (D-003, D-008, D-012) |
+| **B — métier technique** | Claude. Yohan lit chaque ligne et sait l'expliquer avant le commit. | Adaptateurs, persistance, migrations, gabarits |
+| **C — plomberie** | Claude. Yohan survole. | Maven, configuration Spring, tests d'architecture |
+
+- **Rien n'entre dans un commit que Yohan ne sait pas expliquer.**
+- **Indices gradués en zone A**, au niveau demandé par Yohan : 1) une question
+  qui oriente ; 2) le nom du concept ou du patron ; 3) du pseudo-code ; 4) le
+  code. Claude ne monte pas d'un cran sans qu'on le lui demande.
+- En zone A, Claude prépare les fichiers avec des `TODO` qui disent **quoi**
+  faire et quelle décision s'applique, jamais **comment**.
+
 ## 3. Comment mener la discussion
 
 - **Une réponse = une position.** Pas de « ça dépend » sans recommandation qui

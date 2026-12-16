@@ -247,6 +247,15 @@ tranchées ; on les promeut en `D-NNN` au moment de la validation.
   la publication complète de **toutes** les sources suivies (Landmark :
   mercredi annoncé ; Cineplex : Q10). Corollaire : les avant-premières du
   jeudi tombent dans la semaine précédant la sortie ; à trancher avec Q10.
+- **Clé technique + clé naturelle** (proposition de Yohan, 2026-12-15) : chaque
+  table a une clé technique générée (`id`, pour les clés étrangères) **et** la
+  clé de la source (`source`, `id_source`) sous contrainte `UNIQUE`. La clé
+  technique ne sort jamais de la persistance : ni dans le domaine, ni dans une
+  URL, ni dans un UID `.ics` (D-001, D-008). Raison : pratique courante (clés
+  étrangères compactes, format de la clé source libre) ; l'identité reste la
+  clé naturelle, car c'est elle qui dit « cette fiche est celle d'hier ». Une
+  source sans identifiant stable : son adaptateur en fabrique un, déterministe.
+  À trancher à l'étape 1.4 (schéma).
 - **D-010 réécrite** (proposition du 2026-10-09) : chaque fiche s'affiche avec
   le titre que la source lui donne ; un abonné EN au Québec voit « Other
   Mommy » et « Autre Maman » comme deux lignes. Le regroupement VF/VO sur une
