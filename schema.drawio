@@ -1,0 +1,120 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Domaine et tables" id="domaine-tables">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Titres -->
+        <mxCell id="titre" value="Domaine et tables — CinemaTower (2026-12-16)" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="1080" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="sous-titre" value="Les tables à droite sont une PROPOSITION : le schéma se tranche à l'étape 1.4. Le domaine à gauche reprend les TODO de domaine/." style="text;html=1;fontSize=12;fontColor=#B85450;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="1080" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="entete-domaine" value="DOMAINE — les idées métier&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal&quot;&gt;Java, paquet domaine/ (zone A)&lt;/span&gt;" style="text;html=1;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;fontColor=#1F4E79;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="320" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="entete-tables" value="TABLES — la forme du stockage&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal&quot;&gt;SQL, migration Flyway V1 (zone B, étape 1.4)&lt;/span&gt;" style="text;html=1;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;fontColor=#2D6A2D;" vertex="1" parent="1">
+          <mxGeometry x="780" y="65" width="340" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Domaine (gauche) -->
+        <mxCell id="d-cinema" value="&lt;b&gt;Cinema&lt;/b&gt;&lt;hr&gt;identifiant (vient de la source, opaque)&lt;br&gt;nom&lt;br&gt;fuseau (ex. America/Toronto)" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="320" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-collecte" value="&lt;b&gt;Collecte&lt;/b&gt; — soit l'une, soit l'autre&lt;hr&gt;&lt;b&gt;Réussie&lt;/b&gt; : cinéma, instant, séances&lt;br&gt;&lt;b&gt;Échouée&lt;/b&gt; : cinéma, instant, raison&lt;br&gt;&lt;i&gt;Une Échouée n'a pas de séances : impossible de les lire (D-003)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="320" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-seance" value="&lt;b&gt;Seance&lt;/b&gt;&lt;hr&gt;début (un instant, D-005)&lt;br&gt;fiche&lt;br&gt;lien de réservation (opaque, D-008)" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="320" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-fiche" value="&lt;b&gt;Fiche&lt;/b&gt; — un film dans une version (D-012)&lt;hr&gt;identifiant (vient de la source, opaque)&lt;br&gt;titre&lt;br&gt;version&lt;br&gt;ponctuelle ?" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="530" width="320" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-version" value="&lt;b&gt;Version&lt;/b&gt;&lt;hr&gt;langue audio (ou inconnue)&lt;br&gt;langue des sous-titres (ou inconnue)" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="670" width="320" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-semaine" value="&lt;b&gt;SemaineCinema&lt;/b&gt; — calculée&lt;hr&gt;vendredi → jeudi, dans le fuseau du cinéma" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#f5f5f5;strokeColor=#6c8ebf;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="800" width="320" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-diff" value="&lt;b&gt;Diff&lt;/b&gt; — calculé&lt;hr&gt;à l'affiche (dont « nouveau »)&lt;br&gt;parti" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#f5f5f5;strokeColor=#6c8ebf;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="890" width="320" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Relations du domaine -->
+        <mxCell id="r-d1" value="concerne" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;exitX=0;exitY=0.3;entryX=0;entryY=0.7;strokeColor=#6c8ebf;" edge="1" parent="1" source="d-collecte" target="d-cinema">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="15" y="276"/><mxPoint x="15" y="173"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="r-d2" value="contient (si réussie)" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;strokeColor=#6c8ebf;" edge="1" parent="1" source="d-collecte" target="d-seance">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r-d3" value="projette" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;strokeColor=#6c8ebf;" edge="1" parent="1" source="d-seance" target="d-fiche">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r-d4" value="a une" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;strokeColor=#6c8ebf;" edge="1" parent="1" source="d-fiche" target="d-version">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Tables (droite) -->
+        <mxCell id="t-cinema" value="&lt;b&gt;cinema&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt; bigint, généré ← clé technique&lt;br&gt;source text&lt;br&gt;id_source text&lt;br&gt;nom text&lt;br&gt;fuseau text&lt;br&gt;&lt;i&gt;UNIQUE (source, id_source) ← clé naturelle&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="780" y="110" width="340" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="t-collecte" value="&lt;b&gt;collecte&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt; bigint, généré&lt;br&gt;cinema_id → cinema.id&lt;br&gt;collectee_le timestamptz&lt;br&gt;statut text (REUSSIE | ECHOUEE)&lt;br&gt;raison_echec text, vide si réussie&lt;br&gt;reponse_brute jsonb (D-011)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="780" y="270" width="340" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="t-seance" value="&lt;b&gt;seance&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt; bigint, généré&lt;br&gt;collecte_id → collecte.id&lt;br&gt;fiche_id → fiche.id&lt;br&gt;debut timestamptz (D-005)&lt;br&gt;lien_reservation text" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="780" y="430" width="340" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="t-fiche" value="&lt;b&gt;fiche&lt;/b&gt;&lt;hr&gt;&lt;u&gt;id&lt;/u&gt; bigint, généré&lt;br&gt;source text&lt;br&gt;id_source text&lt;br&gt;titre text&lt;br&gt;langue_audio text, vide si inconnue&lt;br&gt;langue_sous_titres text, vide si inconnue&lt;br&gt;ponctuelle boolean&lt;br&gt;&lt;i&gt;UNIQUE (source, id_source)&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="780" y="570" width="340" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="t-aucune" value="&lt;b&gt;Aucune table&lt;/b&gt;&lt;hr&gt;SemaineCinema et Diff se recalculent à partir des collectes.&lt;br&gt;&lt;i&gt;(Le diff pourra être journalisé à l'étape 1.5.)&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#f5f5f5;strokeColor=#999999;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="830" width="340" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- Clés étrangères entre tables -->
+        <mxCell id="r-t1" value="N → 1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;exitX=1;exitY=0.3;entryX=1;entryY=0.7;strokeColor=#82b366;" edge="1" parent="1" source="t-collecte" target="t-cinema">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1145" y="309"/><mxPoint x="1145" y="201"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="r-t2" value="N → 1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;exitX=1;exitY=0.3;entryX=1;entryY=0.7;strokeColor=#82b366;" edge="1" parent="1" source="t-seance" target="t-collecte">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1145" y="463"/><mxPoint x="1145" y="361"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="r-t3" value="N → 1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=10;strokeColor=#82b366;" edge="1" parent="1" source="t-seance" target="t-fiche">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Correspondances domaine → tables (traduites par RepoCollecte) -->
+        <mxCell id="m1" value="identifiant éclaté en source + id_source,&lt;br&gt;et un id technique en plus" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="d-cinema" target="t-cinema">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m2" value="2 cas (Réussie / Échouée)&lt;br&gt;→ 1 table + colonne statut" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="d-collecte" target="t-collecte">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m3" value="+ collecte_id : la séance sait de quelle photo elle vient" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="d-seance" target="t-seance">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m4" value="" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.35;" edge="1" parent="1" source="d-fiche" target="t-fiche">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m5" value="pas de table :&lt;br&gt;deux colonnes de fiche" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.75;" edge="1" parent="1" source="d-version" target="t-fiche">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m6" value="calculée, pas stockée" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.3;" edge="1" parent="1" source="d-semaine" target="t-aucune">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m7" value="calculé, pas stocké" style="html=1;dashed=1;endArrow=open;fontSize=10;fontColor=#666666;strokeColor=#999999;exitX=1;exitY=0.5;entryX=0;entryY=0.7;" edge="1" parent="1" source="d-diff" target="t-aucune">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Notes -->
+        <mxCell id="note-repo" value="&lt;b&gt;Qui traduit ? RepoCollecte&lt;/b&gt; (zone B, étape 1.4)&lt;hr&gt;Il lit des lignes SQL et construit des objets du domaine, et l'inverse.&lt;br&gt;Exemple : une ligne collecte avec statut = ECHOUEE devient une Échouée(raison) ;&lt;br&gt;avec REUSSIE, il charge ses lignes seance et construit une Réussie(séances)." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1000" width="520" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="note-cles" value="&lt;b&gt;À retenir&lt;/b&gt;&lt;hr&gt;• L'id technique n'existe que côté tables. Le domaine ne le voit jamais (D-001, D-008).&lt;br&gt;• Une collecte ne s'écrase jamais : une nouvelle ligne par jour (D-011).&lt;br&gt;• &lt;b&gt;À trancher (étape 1.4)&lt;/b&gt; : si la source corrige le titre d'une fiche, la ligne fiche est-elle mise à jour ?" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;arcSize=6;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="600" y="1000" width="520" height="110" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

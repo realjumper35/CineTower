@@ -37,10 +37,13 @@
             <artifactId>spring-boot-starter-thymeleaf</artifactId>
         </dependency>
 
-        <!-- Persistance : SQL explicite (JdbcClient), schéma par migrations versionnées. -->
+        <!-- Persistance : Spring Data JDBC (D-014), pas JPA. Dépôts CrudRepository
+             sur des records ; JdbcClient reste disponible (même starter) pour les
+             requêtes que Spring Data ne fournit pas (ON CONFLICT). Schéma par
+             migrations versionnées Flyway, jamais généré depuis le code. -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-jdbc</artifactId>
+            <artifactId>spring-boot-starter-data-jdbc</artifactId>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>

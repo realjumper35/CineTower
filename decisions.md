@@ -172,6 +172,26 @@ celle qui la remplace.
 - Exclut : toute autre clé ou secret dans un fichier versionné ; le `.env`
   de l'application reste ignoré (CLAUDE.md §5.1).
 
+**D-014 — Persistance : Spring Data JDBC ; schéma par Flyway seul.** _(2026-12-18, choix de Yohan)_
+- Raison : les collectes s'ajoutent et ne se modifient jamais (D-011) ; les
+  forces de JPA (contexte de persistance, détection des modifications,
+  chargement paresseux) n'ont rien à surveiller, et un record ne peut pas
+  être une entité JPA. Spring Data JDBC accepte les records, n'écrit que sur
+  `save()`, et son modèle d'agrégat correspond au domaine (`collecte`
+  possède ses `seance` ; `cinema` et `fiche` sont référencés par id).
+  Préféré à `JdbcClient` seul pour la lisibilité du mapping et les dépôts
+  `CrudRepository`, que Yohan connaît. Le schéma est une décision relue (SQL
+  versionné), pas une conséquence du code. Les annotations de persistance
+  vivent dans `repository/`, jamais dans `domaine/` (D-002, `ArchitectureTest`).
+- Exclut : JPA / Hibernate (`spring-boot-starter-data-jpa`) ; `ddl-auto` sous
+  toutes ses valeurs.
+- **À vérifier** à l'étape 1.4, par un test d'intégration : la colonne
+  `jsonb` (`reponse_brute`, D-011) demande un convertisseur ; l'insertion
+  idempotente (`ON CONFLICT`) n'est pas fournie et s'écrira en `@Query` ou
+  avec `JdbcClient` (inclus dans le même starter).
+- À revoir si : le modèle d'écriture devient riche et souvent modifié
+  (abonnés et préférences, étape 1.7).
+
 ---
 
 ## En attente

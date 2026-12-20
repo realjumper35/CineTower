@@ -35,7 +35,7 @@ Java 25, Spring Boot 4, PostgreSQL, Thymeleaf (D-006).
    3. Port `SourceProgrammation` et adaptateur Cineplex, testé sur des réponses
       réelles enregistrées, sans réseau.
    4. Persistance : base `cinematower_test`, profil de test, Flyway `V1`,
-      schéma, `JdbcClient`, collecte idempotente, premier test d'intégration.
+      schéma, Spring Data JDBC (D-014), collecte idempotente, premier test d'intégration.
    5. Collecte quotidienne planifiée, diff journalisé. Y arriver vite : chaque
       jour sans collecte est de l'historique perdu.
    6. Rendu de l'infolettre et de la page film × cinéma (Thymeleaf), sans envoi.
