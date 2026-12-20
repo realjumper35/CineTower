@@ -96,6 +96,17 @@ celle qui la remplace.
   X »).
 - En attente de Q10 (`sources.md`) : le jour d'envoi (premier jour où la semaine
   S+1 est complète) et le rattachement des avant-premières du jeudi.
+- ⚠ 2026-12-19, portée du « vendredi → jeudi » : c'est un choix de **produit**
+  (le découpage de l'infolettre), pas une règle de source ; un film sorti un
+  mercredi serait simplement « nouveau » dans la semaine qui le contient.
+  Le vendredi est retenu parce que c'est le jour de sortie : **confirmé chez
+  Landmark** (`ReleaseDate` des sorties à venir tous un vendredi, avant-premières
+  le jeudi, `sources.md`) ; **à vérifier chez Cineplex** (jours de
+  `releaseDate` des fiches à venir dans une réponse `/showtimes`). La
+  Cinémathèque n'a pas de semaine (programmation ponctuelle) : son rapport au
+  diff se tranchera à sa reconnaissance. Si le jour de début devait un jour
+  varier par cinéma, ce serait une donnée de référence du cinéma (comme son
+  fuseau), jamais un `if source == …` (D-002).
 
 **D-009 — Un film du domaine porte un identifiant TMDB quand le rapprochement réussit.** _(2026-10-09)_
 - Raison : au sein d'une source, l'identifiant de la source suffit à regrouper
@@ -267,6 +278,46 @@ tranchées ; on les promeut en `D-NNN` au moment de la validation.
   la publication complète de **toutes** les sources suivies (Landmark :
   mercredi annoncé ; Cineplex : Q10). Corollaire : les avant-premières du
   jeudi tombent dans la semaine précédant la sortie ; à trancher avec Q10.
+- **Avant-premières : « nouveau » la semaine de la sortie, pas celle de
+  l'avant-première** (proposition du 2026-12-19, après la précision de Yohan
+  sur Cineplex ; révisée le même jour après la réponse `/showtimes` du 19) :
+  une séance porte, dans le domaine, l'indication « avant-première », que
+  l'**adaptateur** remplit **seulement si sa source la marque** (D-002). Une
+  fiche dont toutes les séances de la semaine S sont des avant-premières est
+  à l'affiche en S avec l'étiquette « avant-première », et ne sera « nouveau »
+  qu'en S+1. Raison : sinon l'étiquette « nouveau » est consommée par une ou
+  deux séances d'avant-première, et la vraie sortie passe sans marque.
+  - Élément nouveau (2026-12-19, Q17) : Cineplex ne marque pas ses
+    avant-premières dans `/showtimes`. Le repli heuristique (séances qui
+    précèdent le premier vendredi de la fiche) est **retiré** : il étiquetait
+    « avant-première » une vraie sortie en milieu de semaine (Angry Birds 3,
+    premières séances un mardi, horaire complet) et ne distingue pas un jeudi
+    d'avant-première d'un jeudi de sortie.
+  - Sans marqueur, une fiche est « nouveau » la première semaine où elle
+    joue, avant-première comprise : défaut connu, accepté à l'étape 1. **À
+    mesurer** par la collecte quotidienne : il n'existe que si les
+    avant-premières sont publiées avant l'envoi de l'infolettre de leur
+    semaine (Q10). Sinon la fiche apparaît pour la première fois dans
+    l'infolettre de sa sortie et le défaut disparaît de lui-même.
+  - Avant-première dans certains cinémas seulement (question de Yohan,
+    2026-12-19) : sans effet sur les blocs par cinéma, puisque le diff porte
+    sur le couple (cinéma, fiche) ; seul le cinéma de l'avant-première a le
+    défaut. Mais « Nouveau partout » (D-008) exige que la fiche soit nouvelle
+    la **même semaine** dans tous les cinémas suivis : une avant-première
+    dans un seul d'entre eux en fait sortir le film. C'est le cas visé
+    (sortie large type Avengers, souvent précédée d'avant-premières).
+    **À mesurer** avec le reste du défaut avant de changer la définition.
+  - Examinée (idée de Yohan, 2026-12-19) : « nouveau = première séance il y
+    a moins de 7 jours ». Non retenue : l'horloge part de la première séance,
+    donc de l'avant-première, et ne règle pas le problème ; la fenêtre
+    glissante ne s'aligne pas sur un envoi hebdomadaire (selon le jour
+    d'envoi, une fiche peut être nouvelle dans deux infolettres ou dans
+    aucune). Seule différence utile avec le diff : une reprise après une
+    absence ne serait pas « nouveau ».
+  - Écartée : la date de sortie de la source (absente de `/showtimes`,
+    fausse pour les reprises, inexistante à la Cinémathèque). Reste à
+    vérifier : `/movies` (`isEarlyAccess`) et Landmark (`705 Early
+    Access`), Q17. À trancher avec `CalculDiff` (étape 1.2).
 - **Clé technique + clé naturelle** (proposition de Yohan, 2026-12-15) : chaque
   table a une clé technique générée (`id`, pour les clés étrangères) **et** la
   clé de la source (`source`, `id_source`) sous contrainte `UNIQUE`. La clé

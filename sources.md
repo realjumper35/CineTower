@@ -56,6 +56,14 @@ pas confirmé.
   jeudi, donc avant la publication « du vendredi » de sa semaine. Les préventes de
   gros films (billets vendus des semaines à l'avance) contredisent aussi une
   publication d'un seul bloc. Voir Q10.
+- Précision de Yohan (2026-12-19, **à vérifier**) : sortie le vendredi ;
+  avant-premières souvent le mercredi et le jeudi, rarement le mardi ; « le
+  programme de la semaine » est disponible chaque vendredi. Reste à savoir si
+  ces avant-premières sont des séances de la fiche principale (comme chez
+  Landmark) ou des fiches à part (`isEarlyAccess` existe dans `/movies`) :
+  Q17 (2026-12-19 : fiche principale, non marquée dans `/showtimes`).
+  Rappel : `/showtimes` ne porte pas `releaseDate` (seul `/movies` l'a),
+  et une reprise garde son ancienne date.
 
 ### Versions linguistiques sur cineplex.com (observation de Yohan sur le site, 2026-10-09)
 
@@ -123,6 +131,61 @@ non : **à préciser** (si non envoyé, Q7 = un jour).
   `isEvent`, `presentationType` (« Film Presentation »).
 - Aucun identifiant externe (IMDb, TMDB) ni date de sortie dans cette réponse.
 - `startDate` : date locale sans décalage (`2026-10-10T00:00:00`).
+
+### Constats de `GET /showtimes?language=fr&locationId=9195` (réponse réelle, Carrefour Angrignon, collée par Yohan le 2026-12-19)
+
+Requête Bruno avec `showDate` = 2026-12-17 dans l'environnement. Envoi effectif
+du paramètre `date` : **à vérifier** (onglet Timeline de Bruno).
+
+**Fenêtre de dates (Q7)**
+- `dates[]` va du 2026-12-19 (samedi, jour de la requête) au 2026-12-31 :
+  13 jours.
+- Le 19 ne contient qu'une séance (Avengers: Docteur Doom VF, 22 h 20) : les
+  séances déjà commencées sont retirées ; `isInThePast` toujours `false`.
+- Si `date=2026-12-17` a été envoyé, l'API ignore une date passée. Hypothèse
+  **à vérifier** : avec `date`, un seul jour (réponse du 2026-10-09) ; sans,
+  toute la fenêtre. Dans les deux cas, on ne relit pas hier : ce qu'on n'a pas
+  collecté est perdu (D-011).
+
+**Publication de la semaine S+1 (Q10)**
+- Le samedi 19, la semaine du 25 au 31 ne compte que 5 fiches : Avengers
+  Doomsday VO (34362), Jumanji: Open World (37433), The Angry Birds Movie 3
+  (60527), Werwulf (37698, absent dès le 30), Mr. Irrelevant (61282). La
+  semaine courante en compte une dizaine.
+- Absentes du 25 alors qu'elles jouent cette semaine : Dune (61003, 37998),
+  Avengers: Docteur Doom VF (61587), Santa Claude (61923), 37583.
+- Même schéma que Landmark : nouveautés d'abord, films à l'affiche plus tard.
+  Une collecte du samedi ne permet pas de calculer le diff de S+1.
+
+**Départs en cours de semaine**
+- Hunger Games: Sunrise on the Reaping (38010) absent dès le mardi 22 ;
+  Hexe / Hexed (61792 / 38464) absents dès le jeudi 24.
+- L'ensemble des fiches d'une semaine est l'union de ses jours ; il se lit
+  dans une collecte faite avant le vendredi où elle commence, une fois la
+  semaine publiée en entier.
+
+**Avant-premières (Q17, moitié Cineplex)**
+- **Aucun marqueur dans `/showtimes`.** Une fiche qui apparaît en milieu de
+  semaine garde le même `id` les jours suivants (fiche principale), et ses
+  séances n'ont que `Regular` ou `3D` dans `experienceTypes`.
+- Premières séances le jeudi 24 : Jumanji (37433), Werwulf (37698),
+  Mr. Irrelevant (61282). Premières séances le mardi 22, horaire complet
+  (4 à 5 séances par jour) : Angry Birds 3 (60527). Dates de sortie
+  officielles : **à vérifier** (absentes de `/showtimes`).
+- Le 24 (veille de Noël), tous les films ont un horaire écourté : le nombre
+  de séances ne distingue pas une avant-première d'une sortie.
+- Conséquence : l'adaptateur Cineplex ne peut pas remplir l'indication
+  « avant-première » à partir de `/showtimes`. `/movies` (`isEarlyAccess`)
+  reste à confronter.
+
+**Divers (adaptateur, étape 1.3)**
+- Jumanji : `localRating`, `ratingDescription`, `warnings` à `null` (non
+  classé) ; `genres` peut être `[]`. L'adaptateur doit les accepter.
+- `showStartDateTimeUtc` cohérent avec l'heure normale de l'Est
+  (22 h 20 → 03 h 20 Z).
+- Bonne fixture pour l'étape 1.3 (paires VF/VO, 3D, classement nul,
+  13 jours) : à enregistrer sous
+  `CineTower/src/test/resources/fixtures/cineplex/showtimes-9195-2026-12-19.json`.
 
 ### Constats de `GET /movies` (réponses réelles relevées par Yohan, 2026-10-09)
 
@@ -399,13 +462,14 @@ Constats de la page de programmation (2026-09-29) :
 | Q4 | `ETag` / `304` pris en charge ? | Bruno 06 juste après 04 |
 | Q5 | Forme du 401 : clé absente et clé invalide se distinguent-elles ? | Bruno 07 → 08 |
 | Q6 | `showStartDateTime` contient-il un décalage horaire ? | **En grande partie levée (2026-10-09)** : non, mais `showStartDateTimeUtc` donne l'instant. Reste : Bruno 04 sur Vancouver (1422) pour confirmer le champ UTC hors du fuseau de l'Est |
-| Q7 | Combien de jours par appel `/showtimes` sans date ? | Bruno 05 |
+| Q7 | Combien de jours par appel `/showtimes` sans date ? | **En partie levée (2026-12-19)** : 13 jours à partir du jour courant, séances commencées retirées. Reste : `date` était-il envoyé ? (Timeline de Bruno). Hypothèse **à vérifier** : avec `date`, un jour ; sans, la fenêtre |
 | Q8 | Comment Landmark expose-t-il ses séances ? | **Levée (2026-10-09)** : API JSON `movieapi…/movies/22/<cinéma>` (et copie dans le HTML), heure locale sans fuseau. Restent : stabilité des `Scheduleid`, `FilmId` d'un cinéma à l'autre, lien `/booking` depuis un courriel, conditions d'utilisation |
 | Q16 | Landmark accepte-t-il un accès automatisé ? | **Techniquement levée (2026-10-09)** : `curl` → 403 Akamai ; Bruno (`bruno-runtime/4.2.1`) → 200 ; `HttpClient` du JDK avec `CinemaTower/0.1` → 200. Restent : 1) lire les conditions d'utilisation du site (bloquant avant toute collecte planifiée) ; 2) écrire à Landmark (guestservices@landmarkcinemas.com), recommandé, non bloquant. Landmark n'est pas dans l'étape 1 |
 | Q9 | `perfix` de la Cinémathèque stable dans le temps ? | Relever les liens deux jours de suite |
-| Q10 | Quand la semaine S+1 apparaît-elle dans `/showtimes` ? D'un bloc ou film par film (préventes, avant-premières) ? Landmark, 2026-10-09 : film par film, les nouveautés d'abord, les films à l'affiche plus tard (mercredi annoncé) | Bruno 05 une fois par jour du lundi au vendredi, noter la dernière date renvoyée et les films de S+1 déjà présents |
+| Q10 | Quand la semaine S+1 apparaît-elle dans `/showtimes` ? D'un bloc ou film par film (préventes, avant-premières) ? Landmark, 2026-10-09 : film par film, les nouveautés d'abord, les films à l'affiche plus tard (mercredi annoncé). Cineplex, samedi 2026-12-19 : même schéma, 5 fiches publiées pour S+1 contre une dizaine en S | Bruno 05 une fois par jour du lundi au vendredi, noter la dernière date renvoyée et les films de S+1 déjà présents |
 | Q11 | `/movies` donne-t-il un identifiant externe (IMDb, TMDB), une date de sortie, ou un champ reliant une VF à sa VO ? (absents de `/showtimes`) | **Levée (2026-10-09)** : date de sortie oui ; identifiant externe et lien VF/VO non |
 | Q12 | Le titre québécois (ex. « Rapide et dangereux ») est-il celui que renvoie Cineplex avec `language=fr` ? Et TMDB en `fr-CA` ? | Bruno 03 sur un film à titre traduit ; même film sur TMDB en `fr-CA` et `fr-FR` |
 | Q13 | Au Québec, VF et VO : deux fiches ou une ? | **Levée (2026-10-09)** : deux fiches, deux `id`, version dans `languageCode` / `subtitleLanguage`, aucun champ ne les relie |
 | Q14 | Quelle URL ouvre la réservation d'une séance **sans clé**, depuis le navigateur d'un abonné ? | Fournies par séance (`ticketingUrl`, `deeplinkUrl`, `seatMapUrl`). Ouvrir chacune dans une fenêtre privée ; méfiance pour `deeplinkUrl` (chemin protégé par la clé) |
 | Q15 | `experienceTypes` : liste des valeurs (Regular, 3D, VIP, D-BOX, IMAX, IMAX 70 mm… selon Yohan), combinables sur une même séance ? | Partiellement levée (2026-10-09) : `Regular`, `3D` observés, non traduits avec `language=fr`. Reste : un cinéma avec IMAX et VIP pour les combinaisons |
+| Q17 | Une avant-première (mardi à jeudi avant une sortie du vendredi) est-elle **marquée** par la source ? **Cineplex `/showtimes` : non (2026-12-19)**, séances de la fiche principale, `experienceTypes` ordinaires ; reste `/movies` et Landmark. Cineplex : séance de la fiche principale ou fiche à part (`isEarlyAccess`, vu seulement dans `/movies`), et `/showtimes` porte-t-il un signal sur la séance ? Landmark : les séances du jeudi sur la fiche principale (Avengers: Doomsday le 17) portent-elles l'expérience `705 Early Access` ou une autre ? | Cineplex : Bruno 04 un mercredi ou un jeudi de grosse sortie, noter l'`id` du film de vendredi, les jours et `experienceTypes` de ses séances ; comparer avec `/movies`. Landmark : relire les expériences des séances du jeudi dans la réponse enregistrée |

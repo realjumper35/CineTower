@@ -58,6 +58,12 @@ class CalculDiffTest {
     void une_fiche_dont_seul_le_titre_a_change_n_est_ni_nouvelle_ni_partie() {
     }
 
+    // Proposition EN ATTENTE (decisions.md, Avant-premières ; dépend de Q17).
+    @Test
+    @Disabled("règle en attente de validation")
+    void une_fiche_vue_seulement_en_avant_premiere_est_nouvelle_la_semaine_de_sa_sortie() {
+    }
+
     // Proposition EN ATTENTE (decisions.md, Fiches ponctuelles). À n'écrire
     // qu'une fois la règle validée.
     @Test
