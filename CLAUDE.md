@@ -61,6 +61,24 @@ du dépôt. On découpe par valeur d'apprentissage :
   code. Claude ne monte pas d'un cran sans qu'on le lui demande.
 - En zone A, Claude prépare les fichiers avec des `TODO` qui disent **quoi**
   faire et quelle décision s'applique, jamais **comment**.
+- **Base de fichier** (demande de Yohan, 2026-12-30) : la structure et les
+  signatures, avec deux repères en commentaire : « À FAIRE » (du code à écrire)
+  et « À RÉFLÉCHIR » (une logique à trouver avant d'écrire). Montrer d'abord dans
+  quel contexte la classe sera utilisée.
+- **Bibliothèques** (demande de Yohan, 2026-12-31) : il n'a pas à maîtriser les
+  API comme `java.time`. Claude écrit ces appels, même en zone A ; Yohan écrit la
+  logique autour et sait dire ce que fait chaque méthode et chaque classe.
+- **Essayer avant de voir** (2026-12-31) : Yohan reprend Java après une longue
+  pause et craint d'apprendre moins avec l'IA. En zone A, il tente d'abord ;
+  Claude ne donne le code complet qu'après une tentative et sur demande.
+  Expliquer les notions de base quand elles bloquent (`this`, `static`, `record`).
+
+### Où on en est (2026-12-31)
+
+- Étape 1.2 : `SemaineCinema` écrite, en grande partie par Claude. À reprendre
+  par Yohan : vider `contient`, la réécrire sans regarder, puis l'expliquer.
+- Suivant : `Cinema`, puis `Version`, `Fiche`, `Seance`, `Collecte`, et enfin
+  `Diff` et `CalculDiff`.
 
 ## 3. Comment mener la discussion
 
@@ -84,6 +102,7 @@ du dépôt. On découpe par valeur d'apprentissage :
 | `decisions.md` | Journal des décisions tranchées, avec la raison | Numérotation continue `D-NNN` |
 | `sources.md` | Constats sur chaque source de données, datés, et questions ouvertes | Se complète à chaque reconnaissance |
 | `docs/cinematower-flux.drawio` | Schéma du flux : source → adaptateur → domaine → courriel, et champs Cineplex vers domaine | À tenir à jour avec le domaine et les adaptateurs |
+| `docs/cinematower-base.drawio` | Schéma des tables, avec un exemple rempli jusqu'au diff | Proposition jusqu'à l'étape 1.4 |
 | `schema.drawio` | Schéma du domaine et des tables | Tables : proposition jusqu'à l'étape 1.4 |
 | `bruno/` | Une collection Bruno, un dossier par source ; la clé dans `bruno/.env` (ignoré) | Pas un client : un outil d'enquête |
 
