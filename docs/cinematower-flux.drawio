@@ -306,7 +306,7 @@
         <mxCell id="c56" value="&lt;b&gt;À vérifier pendant le code&lt;/b&gt;&lt;br&gt;Q2 : vistaSessionId reste-t-il le même d&#39;une collecte à l&#39;autre ?&lt;br&gt;Q14 : quel lien s&#39;ouvre sans clé, depuis un courriel ?&lt;br&gt;Noms et imbrication : ton fichier JSON fait foi." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;rounded=1;arcSize=6;fillColor=#FFF2CC;strokeColor=#B8860B;align=left;spacingLeft=12;fontSize=13;fontColor=#1A1A1A;" vertex="1" parent="1">
           <mxGeometry x="740" y="780" width="700" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="c57" value="Le modèle de droite reprend les TODO du paquet domaine/. Les tables sont dans schema.drawio." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;text;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontColor=#1A1A1A;fontSize=13;fontColor=#555555;" vertex="1" parent="1">
+        <mxCell id="c57" value="Le modèle de droite reprend les TODO du paquet domaine/. Les tables sont dans cinematower-base.drawio." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;text;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontColor=#1A1A1A;fontSize=13;fontColor=#555555;" vertex="1" parent="1">
           <mxGeometry x="40" y="890" width="1000" height="26" as="geometry" />
         </mxCell>
       </root>

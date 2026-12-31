@@ -109,7 +109,6 @@ du dépôt. On découpe par valeur d'apprentissage :
 | `sources.md` | Constats sur chaque source de données, datés, et questions ouvertes | Se complète à chaque reconnaissance |
 | `docs/cinematower-flux.drawio` | Schéma du flux : source → adaptateur → domaine → courriel, et champs Cineplex vers domaine | À tenir à jour avec le domaine et les adaptateurs |
 | `docs/cinematower-base.drawio` | Schéma des tables, avec un exemple rempli jusqu'au diff | Proposition jusqu'à l'étape 1.4 |
-| `schema.drawio` | Schéma du domaine et des tables | Tables : proposition jusqu'à l'étape 1.4 |
 | `bruno/` | Une collection Bruno, un dossier par source ; la clé dans `bruno/.env` (ignoré) | Pas un client : un outil d'enquête |
 
 Règles :
