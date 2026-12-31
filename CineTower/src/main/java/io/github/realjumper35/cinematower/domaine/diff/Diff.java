@@ -1,19 +1,21 @@
 package io.github.realjumper35.cinematower.domaine.diff;
 
-// ZONE A — à écrire par Yohan (CLAUDE.md §2).
-//
-// Le résultat d'un diff pour un cinéma et une semaine : ce que le bloc de ce
-// cinéma affichera dans l'infolettre (D-008).
-//
-// TODO Porter :
-//      - « À l'affiche » : toutes les fiches de la semaine ;
-//      - parmi elles, celles à marquer « nouveau » (absentes la semaine
-//        précédente). Une fiche n'apparaît qu'une fois dans le bloc :
-//        l'étiquette évite de la lister deux fois (D-008) ;
-//      - « Parti » : les fiches de la semaine précédente absentes cette
-//        semaine.
-//
-// TODO Un Diff ne change pas une fois calculé.
-//
-// Pas ici : « Nouveau partout » (en tête du courriel). Il croise les diffs de
-// plusieurs cinémas suivis par un abonné ; il viendra avec le rendu.
+import io.github.realjumper35.cinematower.domaine.Fiche;
+
+import java.util.Set;
+
+/**
+ * Ce qui a changé dans un cinéma d'une semaine à l'autre (D-008).
+ *
+ * @param aLAffiche  tous les films de cette semaine
+ * @param nouveautes parmi eux, ceux qui n'étaient pas là la semaine d'avant
+ * @param partis     les films de la semaine d'avant qui ne sont plus là
+ */
+public record Diff(Set<Fiche> aLAffiche, Set<Fiche> nouveautes, Set<Fiche> partis) {
+
+    public Diff {
+        aLAffiche = Set.copyOf(aLAffiche);
+        nouveautes = Set.copyOf(nouveautes);
+        partis = Set.copyOf(partis);
+    }
+}

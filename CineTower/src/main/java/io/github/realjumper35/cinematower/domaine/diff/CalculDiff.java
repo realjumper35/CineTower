@@ -1,20 +1,55 @@
 package io.github.realjumper35.cinematower.domaine.diff;
 
-// ZONE A — à écrire par Yohan (CLAUDE.md §2). Le cœur du produit.
-//
-// Calcule le Diff d'un cinéma entre deux semaines cinéma consécutives.
-//
-// TODO Entrées : de quoi connaître les fiches de la semaine précédente et
-//      celles de la semaine courante, chacune venant d'une collecte réussie
-//      du même cinéma (D-003). Sortie : un Diff.
-//
-// TODO Refuser bruyamment ce que D-003 interdit : une collecte échouée, ou
-//      deux collectes de cinémas différents. Jamais de diff « vide » à la
-//      place.
-//
-// Hors de l'étape 1.2 : QUELLES collectes choisir pour chaque semaine. Ça
-// dépend du jour où la semaine suivante est publiée en entier (Q10 dans
-// sources.md, et « Une semaine n'entre dans le diff que publiée en entier »
-// dans decisions.md). Ici, CalculDiff reçoit ses entrées déjà choisies.
-//
-// Tests : CalculDiffTest. Chaque nom de test vient d'une décision.
+import io.github.realjumper35.cinematower.domaine.Collecte;
+import io.github.realjumper35.cinematower.domaine.Fiche;
+import io.github.realjumper35.cinematower.domaine.Seance;
+import io.github.realjumper35.cinematower.domaine.SemaineCinema;
+
+import java.util.HashSet;
+import java.util.Set;
+
+/** Compare deux semaines d'un même cinéma. Le cœur de CinemaTower. */
+public final class CalculDiff {
+
+    private CalculDiff() {
+        // On n'en crée jamais : on appelle directement CalculDiff.entre(...).
+    }
+
+    /**
+     * Ce qui a changé entre la semaine d'avant et cette semaine.
+     *
+     * <p>Le type Collecte.Reussie rend impossible de comparer une panne (D-003).
+     */
+    public static Diff entre(Collecte.Reussie collecteAvant, Collecte.Reussie collecteMaintenant,
+                             SemaineCinema semaine) {
+        if (!collecteAvant.cinema().equals(collecteMaintenant.cinema())) {
+            throw new IllegalArgumentException("On ne compare pas deux cinémas différents");
+        }
+
+        Set<Fiche> avant = fichesDe(collecteAvant, semaine.precedente());
+        Set<Fiche> maintenant = fichesDe(collecteMaintenant, semaine);
+
+        // À RÉFLÉCHIR : avant      = { Verity, Verity VF }
+        //               maintenant = { Verity, Digger }
+        // Comment obtenir { Digger } ? Et { Verity VF } ?
+
+        // À FAIRE 2 : les nouveautés = les fiches de « maintenant » qui ne sont pas dans « avant ».
+        Set<Fiche> nouveautes = new HashSet<>();
+
+        // À FAIRE 3 : les partis = l'inverse.
+        Set<Fiche> partis = new HashSet<>();
+
+        return new Diff(maintenant, nouveautes, partis);
+    }
+
+    /** Les films de cette collecte qui jouent pendant cette semaine. */
+    private static Set<Fiche> fichesDe(Collecte.Reussie collecte, SemaineCinema semaine) {
+        Set<Fiche> fiches = new HashSet<>();
+
+        // À FAIRE 1 : parcourir les séances de la collecte. Si la séance tombe dans
+        // la semaine, ajouter sa fiche à « fiches ».
+        // Le fuseau se trouve dans le cinéma de la collecte.
+
+        return fiches;
+    }
+}

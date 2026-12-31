@@ -1,20 +1,29 @@
 package io.github.realjumper35.cinematower.domaine;
 
-// ZONE A — à écrire par Yohan (CLAUDE.md §2).
-//
-// Une séance : une fiche projetée à un moment précis dans un cinéma.
-//
-// TODO Porter :
-//      - le début de la séance, comme un instant sur la ligne du temps,
-//        jamais comme une heure locale « nue » (D-005) ;
-//      - la fiche projetée ;
-//      - le lien de réservation chez la source. Le domaine le traite comme
-//        opaque : il ne le construit pas, il ne le lit pas (D-008).
-//
-// Pas maintenant : le type de séance (IMAX, Regular…). Aucune règle du diff
-// ne s'en sert (decisions.md, « En attente », Types de séance) ; il arrivera
-// avec le rendu.
-//
-// À te demander avant d'écrire : pour afficher « 19 h 10 » dans le
-// courriel, de quoi auras-tu besoin en plus de l'instant ? Où cette donnée
-// vit-elle déjà ?
+import java.time.Instant;
+import java.util.Optional;
+
+/**
+ * Un film projeté à un moment précis. Le cinéma n'est pas ici : c'est la
+ * Collecte qui le porte.
+ */
+public record Seance(
+        Instant debut,
+        Fiche fiche,
+        Optional<String> lienReservation
+) {
+
+    public Seance {
+        if (debut == null) {
+            throw new IllegalArgumentException("Une séance doit avoir un début");
+        }
+
+        // À FAIRE 2 : refuser une fiche absente, puis un lienReservation null.
+        if (fiche == null) {
+            throw new IllegalArgumentException("Une séance doit avoir une fiche");
+        }
+        if (lienReservation == null) {
+            throw new IllegalArgumentException("Une séance doit avoir un lien de réservation (vide si aucun)");
+        }
+    }
+}
