@@ -7,7 +7,8 @@ celle qui la remplace.
 > **Reconstitution (2026-09-29).** D-001 à D-005 ont été prises dans une
 > conversation antérieure. Leur énoncé vient des garde-fous de `CLAUDE.md` §5 ;
 > leurs **raisons ont été reconstituées** et sont **à confirmer** par Yohan
-> contre la conversation d'origine. D-004 est perdue.
+> contre la conversation d'origine. D-004, perdue à ce moment-là, a été retrouvée
+> dans cette conversation le 2026-12-30.
 
 ---
 
@@ -32,8 +33,12 @@ celle qui la remplace.
 - Exclut : un diff calculé contre une collecte échouée. Le diff ne compare que
   deux collectes réussies d'un même cinéma.
 
-**D-004 — _Perdue._**
-- À récupérer dans la conversation d'origine. Numéro réservé, ne pas réutiliser.
+**D-004 — Périmètre canadien ; sources initiales : Cineplex, Landmark, Cinémathèque québécoise.** _(2026-09-29, retrouvée le 2026-12-30)_
+- Raison : le produit vise le Canada ; Cineplex et Landmark sont les deux plus
+  grands exploitants du pays, et la Cinémathèque apporte un format radicalement
+  différent (HTML, programmes, projections ponctuelles) qui éprouve le port.
+- Exclut : un modèle de données à fuseau horaire implicite ; un produit limité au
+  Québec.
 
 **D-005 — Pas d'heure sans fuseau.**
 - Raison : le Canada couvre six fuseaux ; une heure locale sans fuseau est ambiguë
@@ -203,12 +208,41 @@ celle qui la remplace.
 - À revoir si : le modèle d'écriture devient riche et souvent modifié
   (abonnés et préférences, étape 1.7).
 
+**D-015 — Le site est rendu côté serveur avec Thymeleaf ; pas d'application monopage, pas d'application native.** _(prise en septembre 2026, confirmée et consignée le 2026-12-30)_
+- Raison : les pages ouvertes depuis un courriel doivent fonctionner sans
+  JavaScript (LCAP), et aucun écran prévu n'a d'état client complexe. Un site
+  rendu côté serveur peut quand même devenir installable (PWA) : ce n'est pas une
+  raison de changer d'architecture.
+- Exclut : Angular ou un autre framework front ; JTE ; une application iOS ou
+  Android. HTMX reste possible plus tard, en complément.
+
 ---
 
 ## En attente
 
 Propositions non validées par Yohan. Pas de numéro tant qu'elles ne sont pas
 tranchées ; on les promeut en `D-NNN` au moment de la validation.
+
+- **Page « Autour de moi »** (idée de Yohan, 2026-12-30 ; après l'étape 1) : une
+  page publique qui montre les films à l'affiche dans les cinémas proches.
+  **Rouvre D-008**, qui exclut un catalogue sur le site ; élément nouveau : la
+  page serait une deuxième vue de la base des collectes, sans appel
+  supplémentaire aux sources (D-011). Reste à trancher :
+  - cinémas ou ville choisis à la main (recommandé : rien à collecter sur la
+    position) ou géolocalisation ;
+  - contenu limité aux films et cinémas, avec renvoi vers la page film × cinéma
+    (recommandé), ou horaires complets ;
+  - conflit avec « Cinémas collectés » ci-dessous : si on ne collecte que les
+    cinémas suivis, la page est vide ailleurs.
+- **Lien unique vers le profil** (principe voulu par Yohan ; modalités proposées
+  le 2026-12-30, à trancher à l'étape 1.7) : l'abonné retrouve ses préférences
+  (langue, cinémas) par un lien reçu par courriel, sans mot de passe. Jeton long,
+  aléatoire et révocable, absent des pages publiques et des journaux. Un simple
+  `GET` ne modifie rien : les antivirus de messagerie ouvrent les liens.
+- **Site installable (PWA)** (idée de Yohan, 2026-12-30 ; après « Autour de
+  moi ») : un manifeste et HTTPS, sans changer l'architecture (D-015). Invitation
+  discrète après l'inscription ou sur la page de préférences. Sur iPhone, l'ajout
+  à l'écran d'accueil reste manuel. Sans intérêt tant qu'il n'y a rien à consulter.
 
 - **Types de séance** (proposition du 2026-10-09) : stocker les libellés
   `experienceTypes` tels que la source les donne, avec une table de traduction

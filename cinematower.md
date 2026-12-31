@@ -15,14 +15,14 @@ catalogue à parcourir.
 ## Périmètre
 
 - Canada.
-- Sources initiales : Cineplex (API JSON non documentée), Landmark (pas encore
-  reconnue), Cinémathèque québécoise (pages HTML, billetterie externe).
+- Sources initiales : Cineplex (API JSON non documentée), Landmark (API JSON
+  reconnue, accès à clarifier : Q16), Cinémathèque québécoise (pages HTML, billetterie externe).
 - TMDB : regroupement des fiches d'une même œuvre (VF/VO, entre sources), après
   l'étape 1 (D-009, D-012).
 
 ## Technique
 
-Java 25, Spring Boot 4, PostgreSQL, Thymeleaf (D-006).
+Java 25, Spring Boot 4 (D-006), PostgreSQL (D-007), Thymeleaf (D-015).
 
 ## Feuille de route
 
@@ -43,6 +43,17 @@ Java 25, Spring Boot 4, PostgreSQL, Thymeleaf (D-006).
 2. Flux `.ics` (tiré par le client) et alerte immédiate (poussée) : deux
    fonctionnalités distinctes.
 3. Surveillance de sièges.
+
+Idées non planifiées (« En attente » de `decisions.md`) : page « Autour de moi »,
+site installable sur téléphone.
+
+## Positionnement
+
+tothemovies.ca (vu le 2026-12-30) est un agenda des salles **indépendantes**
+(Toronto, Montréal, Vancouver, Saskatoon), avec alertes par film et profils.
+CinemaTower s'en distingue par le diff hebdomadaire, y compris les films partis,
+et par les grands exploitants. Ne pas le copier : ni réseau social, ni agenda
+exhaustif.
 
 ## Contexte
 

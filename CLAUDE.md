@@ -39,6 +39,10 @@ feuille de route en tranche verticale, dans l'ordre des sous-étapes de
   (fixtures), jamais sur le réseau (§5.8).
 - Un choix réversible se tranche en codant ; on ne s'arrête que sur
   l'irréversible (schéma, identifiants, URL envoyées par courriel).
+- Rien hors de l'étape 1 ne se code avant qu'elle soit finie. La page « Autour de
+  moi » et le site installable (PWA) sont des idées notées dans « En attente » de
+  `decisions.md` : ne pas les anticiper dans le code. Si l'une d'elles semble
+  exiger un changement de schéma, le signaler au lieu de le faire.
 
 ### Qui écrit quoi (convenu le 2026-12-15)
 
@@ -79,6 +83,8 @@ du dépôt. On découpe par valeur d'apprentissage :
 | `CLAUDE.md` (ce fichier) | Le **comment travailler** | |
 | `decisions.md` | Journal des décisions tranchées, avec la raison | Numérotation continue `D-NNN` |
 | `sources.md` | Constats sur chaque source de données, datés, et questions ouvertes | Se complète à chaque reconnaissance |
+| `docs/cinematower-flux.drawio` | Schéma du flux : source → adaptateur → domaine → courriel, et champs Cineplex vers domaine | À tenir à jour avec le domaine et les adaptateurs |
+| `schema.drawio` | Schéma du domaine et des tables | Tables : proposition jusqu'à l'étape 1.4 |
 | `bruno/` | Une collection Bruno, un dossier par source ; la clé dans `bruno/.env` (ignoré) | Pas un client : un outil d'enquête |
 
 Règles :
@@ -114,7 +120,8 @@ Règles :
 6. **Pas d'heure sans fuseau** (D-005). Un instant stocké, un fuseau IANA par cinéma.
 7. **Sans JavaScript là où la loi l'exige.** Les pages ouvertes depuis un courriel
    (confirmation, préférences, désabonnement) et la cible `List-Unsubscribe-Post`
-   fonctionnent sans JavaScript (LCAP).
+   fonctionnent sans JavaScript (LCAP). Le site entier est rendu côté serveur
+   (D-015) : pas d'application monopage, pas de framework front.
 8. **Aucun appel réseau vers une source** (Cineplex, Landmark, Cinémathèque) depuis
    une session de travail sans demande explicite de Yohan. Les API non documentées
    s'utilisent avec une empreinte minimale.
