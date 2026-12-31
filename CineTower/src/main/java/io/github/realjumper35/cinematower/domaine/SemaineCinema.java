@@ -19,3 +19,41 @@ package io.github.realjumper35.cinematower.domaine;
 // déduis-tu sur ce que SemaineCinema doit connaître ?
 //
 // Tests : SemaineCinemaTest.
+
+
+import java.time.DayOfWeek;
+import java.time.Instant;
+import java.time.LocalDate;
+import java.time.ZoneId;
+import java.time.ZonedDateTime;
+import java.time.temporal.TemporalAdjusters;
+
+public record SemaineCinema(LocalDate vendredi) {
+
+    public SemaineCinema {
+        if (vendredi.getDayOfWeek() != DayOfWeek.FRIDAY) {
+            throw new IllegalArgumentException("Une semaine cinéma commence un vendredi, pas le " + vendredi);
+        }
+    }
+
+    /**
+     * La semaine cinéma où tombe cet instant, vu depuis ce fuseau.
+     * Ex. : mercredi 30 décembre → semaine qui commence le vendredi 25.
+     */
+    public static SemaineCinema semaineDu(Instant instant, ZoneId fuseau) {
+        ZonedDateTime surPlace = instant.atZone(fuseau);
+        LocalDate jour = surPlace.toLocalDate();
+        LocalDate vendredi = jour.with(TemporalAdjusters.previousOrSame(DayOfWeek.FRIDAY));
+        return new SemaineCinema(vendredi);
+    }
+
+    public SemaineCinema precedente() {
+        return new SemaineCinema(vendredi.minusWeeks(1));
+    }
+
+    /** Vrai si cet instant tombe dans cette semaine. */
+    public boolean contient(Instant instant, ZoneId fuseau) {
+        SemaineCinema semaineDeLInstant = semaineDu(instant, fuseau);
+        return semaineDeLInstant.equals(this);
+    }
+}
