@@ -243,6 +243,19 @@ tranchées ; on les promeut en `D-NNN` au moment de la validation.
   moi ») : un manifeste et HTTPS, sans changer l'architecture (D-015). Invitation
   discrète après l'inscription ou sur la page de préférences. Sur iPhone, l'ajout
   à l'écran d'accueil reste manuel. Sans intérêt tant qu'il n'y a rien à consulter.
+- **CinemaTower utilisable par les IA (serveur MCP)** (idée de Yohan,
+  2026-12-31 ; en fin de projet, une fois l'application bien avancée) : un
+  assistant IA pourrait interroger CinemaTower pour répondre à « quels films
+  quittent l'affiche près de chez moi cette semaine ? ». Proposé : une sortie de
+  plus, en lecture seule, qui lit la base comme le site et l'infolettre (D-011) ;
+  rien à prévoir dans le domaine ni dans le schéma. À trancher alors : accès
+  public ou limité, et ce qu'on a le droit de rediffuser des données des sources.
+  Inclut les robots au sens large (précision de Yohan, 2026-12-31) : les robots
+  des moteurs de recherche et des IA qui lisent les pages publiques du site.
+- **Modèle économique** (Yohan, 2026-12-31) : gratuit pour l'instant ; une
+  dimension payante est à réfléchir plus tard. À vérifier avant de faire payer
+  quoi que ce soit : le droit d'exploiter commercialement les données des sources,
+  dont l'API non documentée de Cineplex.
 
 - **Types de séance** (proposition du 2026-10-09) : stocker les libellés
   `experienceTypes` tels que la source les donne, avec une table de traduction

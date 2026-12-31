@@ -45,7 +45,7 @@ Java 25, Spring Boot 4 (D-006), PostgreSQL (D-007), Thymeleaf (D-015).
 3. Surveillance de sièges.
 
 Idées non planifiées (« En attente » de `decisions.md`) : page « Autour de moi »,
-site installable sur téléphone.
+site installable sur téléphone, accès pour les assistants IA (MCP).
 
 ## Positionnement
 

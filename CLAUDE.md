@@ -75,10 +75,15 @@ du dépôt. On découpe par valeur d'apprentissage :
 
 ### Où on en est (2026-12-31)
 
-- Étape 1.2 : `SemaineCinema` écrite, en grande partie par Claude. À reprendre
-  par Yohan : vider `contient`, la réécrire sans regarder, puis l'expliquer.
-- Suivant : `Cinema`, puis `Version`, `Fiche`, `Seance`, `Collecte`, et enfin
-  `Diff` et `CalculDiff`.
+- Étape 1.2, presque finie. Écrites par Yohan sur une base préparée : `Cinema`,
+  `Version`, `Fiche`, `Seance`, `Collecte`. `SemaineCinema` : en grande partie par
+  Claude. `Diff` : par Claude. Chaque classe a ses tests.
+- **Reprendre ici :** `CalculDiff`, trois « À FAIRE », un à la fois, en commençant
+  par `fichesDe`. Sept tests de `CalculDiffTest` sont rouges d'ici là, c'est voulu.
+- À reprendre par Yohan quand il veut : vider `SemaineCinema.contient`, la réécrire
+  sans regarder, puis l'expliquer.
+- Ensuite : étape 1.3, le port `SourceProgrammation` et l'adaptateur Cineplex
+  (zone B). Il faut une réponse réelle enregistrée avec Bruno (`sources.md`).
 
 ## 3. Comment mener la discussion
 
@@ -97,6 +102,7 @@ du dépôt. On découpe par valeur d'apprentissage :
 
 | Fichier | Ce qu'il contient | Statut |
 |---|---|---|
+| `README.md` | La vitrine du dépôt, écrite à la première personne pour des lecteurs extérieurs | Court. À mettre à jour quand l'état du projet change. |
 | `cinematower.md` | Le **quoi** : produit, périmètre, fonctionnalités, feuille de route | Volontairement court. Ne pas le gonfler. |
 | `CLAUDE.md` (ce fichier) | Le **comment travailler** | |
 | `decisions.md` | Journal des décisions tranchées, avec la raison | Numérotation continue `D-NNN` |
