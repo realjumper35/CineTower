@@ -1,0 +1,1142 @@
+[
+  {
+    "theatre": "Cinéma Famous Players Carrefour Angrignon",
+    "theatreId": 9195,
+    "dates": [
+      {
+        "startDate": "2027-01-02T00:00:00",
+        "movies": [
+          {
+            "id": 61587,
+            "presentationType": "Film Presentation",
+            "name": "Avengers: Docteur Doom",
+            "filmUrl": "vf-avengers-docteur-doom",
+            "isEvent": false,
+            "runtimeInMinutes": 151,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61587_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61587_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61587_768_1024.jpg",
+            "genres": [],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": false,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237366&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237366&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237366&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237366&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237366&a=0000000001&l=9195&m=vf-avengers-docteur-doom&ss=False",
+                    "showtimeShareKey": "v:237366_t:9195_a:0000000001",
+                    "vistaSessionId": 237366,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T11:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T16:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 102,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 8"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237377&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237377&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237377&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237377&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237377&a=0000000001&l=9195&m=vf-avengers-docteur-doom&ss=False",
+                    "showtimeShareKey": "v:237377_t:9195_a:0000000001",
+                    "vistaSessionId": 237377,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T15:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T20:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 104,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 8"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237368&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237368&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237368&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237368&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237368&a=0000000001&l=9195&m=vf-avengers-docteur-doom&ss=False",
+                    "showtimeShareKey": "v:237368_t:9195_a:0000000001",
+                    "vistaSessionId": 237368,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:45:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:45:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 102,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 8"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237380&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237380&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237380&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237380&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237380&a=0000000001&l=9195&m=vf-avengers-docteur-doom&ss=False",
+                    "showtimeShareKey": "v:237380_t:9195_a:0000000001",
+                    "vistaSessionId": 237380,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T22:15:00",
+                    "showStartDateTimeUtc": "2027-01-03T03:15:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 102,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 8"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Avengers: Docteur Doom FR Trailer 7",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [
+              "Déconseillé aux jeunes enfants",
+              "Mise en garde contre la photosensibilité"
+            ],
+            "languageCode": "FR",
+            "language": "Français",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "FR",
+            "detailPageUrl": "https://www.cineplex.com/Film/vf-avengers-docteur-doom",
+            "passesAllowed": true,
+            "hasPosterImage": true
+          },
+          {
+            "id": 34362,
+            "presentationType": "Film Presentation",
+            "name": "Avengers: Doomsday",
+            "filmUrl": "avengers-doomsday",
+            "isEvent": false,
+            "runtimeInMinutes": 151,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/34362_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/34362_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/34362_768_1024.jpg",
+            "genres": [],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "3D"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237372&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237372&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237372&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237372&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237372&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237372_t:9195_a:0000000001",
+                    "vistaSessionId": 237372,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 138,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 4"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237382&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237382&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237382&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237382&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237382&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237382_t:9195_a:0000000001",
+                    "vistaSessionId": 237382,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T21:50:00",
+                    "showStartDateTimeUtc": "2027-01-03T02:50:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 142,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 4"
+                  }
+                ]
+              },
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 3,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237367&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237367&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237367&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237367&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237367&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237367_t:9195_a:0000000001",
+                    "vistaSessionId": 237367,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T10:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T15:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 142,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 4"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237365&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237365&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237365&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237365&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237365&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237365_t:9195_a:0000000001",
+                    "vistaSessionId": 237365,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T11:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T16:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 318,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 10"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237359&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237359&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237359&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237359&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237359&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237359_t:9195_a:0000000001",
+                    "vistaSessionId": 237359,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T14:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T19:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 142,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 4"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237358&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237358&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237358&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237358&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237358&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237358_t:9195_a:0000000001",
+                    "vistaSessionId": 237358,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T14:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T19:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 315,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 10"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237370&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237370&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237370&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237370&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237370&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237370_t:9195_a:0000000001",
+                    "vistaSessionId": 237370,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 317,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 10"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237381&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237381&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237381&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237381&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237381&a=0000000001&l=9195&m=avengers-doomsday&ss=False",
+                    "showtimeShareKey": "v:237381_t:9195_a:0000000001",
+                    "vistaSessionId": 237381,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T22:20:00",
+                    "showStartDateTimeUtc": "2027-01-03T03:20:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 320,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 10"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Avengers: Doomsday EN Trailer 7",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [
+              "Déconseillé aux jeunes enfants",
+              "Mise en garde contre la photosensibilité"
+            ],
+            "languageCode": "EN",
+            "language": "Anglais",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/avengers-doomsday",
+            "passesAllowed": true,
+            "hasPosterImage": true
+          },
+          {
+            "id": 61003,
+            "presentationType": "Film Presentation",
+            "name": "Dune : Troisième partie",
+            "filmUrl": "vf-dune-troisieme-partie",
+            "isEvent": false,
+            "runtimeInMinutes": 150,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61003_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61003_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61003_768_1024.jpg",
+            "genres": [
+              "Action",
+              "Drame"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": false,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237395&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237395&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237395&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237395&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237395&a=0000000001&l=9195&m=vf-dune-troisieme-partie&ss=False",
+                    "showtimeShareKey": "v:237395_t:9195_a:0000000001",
+                    "vistaSessionId": 237395,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T12:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T17:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 80,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 6"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237394&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237394&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237394&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237394&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237394&a=0000000001&l=9195&m=vf-dune-troisieme-partie&ss=False",
+                    "showtimeShareKey": "v:237394_t:9195_a:0000000001",
+                    "vistaSessionId": 237394,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T15:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T20:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 80,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 6"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237393&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237393&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237393&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237393&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237393&a=0000000001&l=9195&m=vf-dune-troisieme-partie&ss=False",
+                    "showtimeShareKey": "v:237393_t:9195_a:0000000001",
+                    "vistaSessionId": 237393,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:50:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:50:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 80,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 6"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237392&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237392&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237392&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237392&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237392&a=0000000001&l=9195&m=vf-dune-troisieme-partie&ss=False",
+                    "showtimeShareKey": "v:237392_t:9195_a:0000000001",
+                    "vistaSessionId": 237392,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T22:10:00",
+                    "showStartDateTimeUtc": "2027-01-03T03:10:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 80,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 6"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Dune : Troisième partie FR Trailer 5",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [
+              "Déconseillé aux jeunes enfants"
+            ],
+            "languageCode": "FR",
+            "language": "Français",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "FR",
+            "detailPageUrl": "https://www.cineplex.com/Film/vf-dune-troisieme-partie",
+            "passesAllowed": false,
+            "hasPosterImage": true
+          },
+          {
+            "id": 37998,
+            "presentationType": "Film Presentation",
+            "name": "Dune: Part Three",
+            "filmUrl": "dune-part-three",
+            "isEvent": false,
+            "runtimeInMinutes": 150,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37998_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37998_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37998_768_1024.jpg",
+            "genres": [
+              "Action",
+              "Drame"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237379&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237379&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237379&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237379&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237379&a=0000000001&l=9195&m=dune-part-three&ss=False",
+                    "showtimeShareKey": "v:237379_t:9195_a:0000000001",
+                    "vistaSessionId": 237379,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T11:10:00",
+                    "showStartDateTimeUtc": "2027-01-02T16:10:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 98,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 5"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237378&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237378&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237378&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237378&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237378&a=0000000001&l=9195&m=dune-part-three&ss=False",
+                    "showtimeShareKey": "v:237378_t:9195_a:0000000001",
+                    "vistaSessionId": 237378,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T14:40:00",
+                    "showStartDateTimeUtc": "2027-01-02T19:40:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 99,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 5"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237397&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237397&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237397&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237397&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237397&a=0000000001&l=9195&m=dune-part-three&ss=False",
+                    "showtimeShareKey": "v:237397_t:9195_a:0000000001",
+                    "vistaSessionId": 237397,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:15:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:15:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 96,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 5"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237396&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237396&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237396&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237396&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237396&a=0000000001&l=9195&m=dune-part-three&ss=False",
+                    "showtimeShareKey": "v:237396_t:9195_a:0000000001",
+                    "vistaSessionId": 237396,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T21:45:00",
+                    "showStartDateTimeUtc": "2027-01-03T02:45:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 101,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 5"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Dune: Part Three EN Trailer 5",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [
+              "Déconseillé aux jeunes enfants"
+            ],
+            "languageCode": "EN",
+            "language": "Anglais",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/dune-part-three",
+            "passesAllowed": false,
+            "hasPosterImage": true
+          },
+          {
+            "id": 37433,
+            "presentationType": "Film Presentation",
+            "name": "Jumanji: Open World",
+            "filmUrl": "jumanji-open-world",
+            "isEvent": false,
+            "runtimeInMinutes": 121,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37433_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37433_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37433_768_1024.jpg",
+            "genres": [
+              "Aventure"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "3D"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237375&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237375&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237375&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237375&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237375&a=0000000001&l=9195&m=jumanji-open-world&ss=False",
+                    "showtimeShareKey": "v:237375_t:9195_a:0000000001",
+                    "vistaSessionId": 237375,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T15:20:00",
+                    "showStartDateTimeUtc": "2027-01-02T20:20:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 220,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 7"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237385&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237385&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237385&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237385&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237385&a=0000000001&l=9195&m=jumanji-open-world&ss=False",
+                    "showtimeShareKey": "v:237385_t:9195_a:0000000001",
+                    "vistaSessionId": 237385,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T21:30:00",
+                    "showStartDateTimeUtc": "2027-01-03T02:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 224,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 7"
+                  }
+                ]
+              },
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 3,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237362&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237362&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237362&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237362&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237362&a=0000000001&l=9195&m=jumanji-open-world&ss=False",
+                    "showtimeShareKey": "v:237362_t:9195_a:0000000001",
+                    "vistaSessionId": 237362,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T12:10:00",
+                    "showStartDateTimeUtc": "2027-01-02T17:10:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 222,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 7"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237371&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237371&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237371&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237371&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237371&a=0000000001&l=9195&m=jumanji-open-world&ss=False",
+                    "showtimeShareKey": "v:237371_t:9195_a:0000000001",
+                    "vistaSessionId": 237371,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 212,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 7"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Jumanji: Open World EN Trailer 7",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [],
+            "languageCode": "EN",
+            "language": "Anglais",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/jumanji-open-world",
+            "passesAllowed": false,
+            "hasPosterImage": true
+          },
+          {
+            "id": 60527,
+            "presentationType": "Film Presentation",
+            "name": "The Angry Birds Movie 3",
+            "filmUrl": "the-angry-birds-movie-3",
+            "isEvent": false,
+            "runtimeInMinutes": 98,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/60527_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/60527_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/60527_768_1024.jpg",
+            "genres": [
+              "Animation",
+              "Film de famille",
+              "Aventure"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237364&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237364&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237364&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237364&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237364&a=0000000001&l=9195&m=the-angry-birds-movie-3&ss=False",
+                    "showtimeShareKey": "v:237364_t:9195_a:0000000001",
+                    "vistaSessionId": 237364,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T11:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T16:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 150,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 9"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237363&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237363&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237363&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237363&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237363&a=0000000001&l=9195&m=the-angry-birds-movie-3&ss=False",
+                    "showtimeShareKey": "v:237363_t:9195_a:0000000001",
+                    "vistaSessionId": 237363,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T12:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T17:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 127,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 1"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237360&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237360&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237360&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237360&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237360&a=0000000001&l=9195&m=the-angry-birds-movie-3&ss=False",
+                    "showtimeShareKey": "v:237360_t:9195_a:0000000001",
+                    "vistaSessionId": 237360,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T13:40:00",
+                    "showStartDateTimeUtc": "2027-01-02T18:40:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 147,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 9"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237373&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237373&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237373&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237373&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237373&a=0000000001&l=9195&m=the-angry-birds-movie-3&ss=False",
+                    "showtimeShareKey": "v:237373_t:9195_a:0000000001",
+                    "vistaSessionId": 237373,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T16:25:00",
+                    "showStartDateTimeUtc": "2027-01-02T21:25:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 152,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 9"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237387&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237387&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237387&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237387&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237387&a=0000000001&l=9195&m=the-angry-birds-movie-3&ss=False",
+                    "showtimeShareKey": "v:237387_t:9195_a:0000000001",
+                    "vistaSessionId": 237387,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T19:00:00",
+                    "showStartDateTimeUtc": "2027-01-03T00:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 152,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 9"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:The Angry Birds Movie 3 EN Trailer 1",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [],
+            "languageCode": "EN",
+            "language": "Anglais",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/the-angry-birds-movie-3",
+            "passesAllowed": true,
+            "hasPosterImage": true
+          },
+          {
+            "id": 37698,
+            "presentationType": "Film Presentation",
+            "name": "Werwulf",
+            "filmUrl": "werwulf",
+            "isEvent": false,
+            "runtimeInMinutes": 120,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37698_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37698_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/37698_768_1024.jpg",
+            "genres": [
+              "Horreur"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237361&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237361&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237361&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237361&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237361&a=0000000001&l=9195&m=werwulf&ss=False",
+                    "showtimeShareKey": "v:237361_t:9195_a:0000000001",
+                    "vistaSessionId": 237361,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T12:30:00",
+                    "showStartDateTimeUtc": "2027-01-02T17:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 140,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 3"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237374&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237374&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237374&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237374&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237374&a=0000000001&l=9195&m=werwulf&ss=False",
+                    "showtimeShareKey": "v:237374_t:9195_a:0000000001",
+                    "vistaSessionId": 237374,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T15:40:00",
+                    "showStartDateTimeUtc": "2027-01-02T20:40:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 140,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 3"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237369&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237369&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237369&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237369&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237369&a=0000000001&l=9195&m=werwulf&ss=False",
+                    "showtimeShareKey": "v:237369_t:9195_a:0000000001",
+                    "vistaSessionId": 237369,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:40:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:40:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 139,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 3"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237383&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237383&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237383&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237383&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237383&a=0000000001&l=9195&m=werwulf&ss=False",
+                    "showtimeShareKey": "v:237383_t:9195_a:0000000001",
+                    "vistaSessionId": 237383,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T21:50:00",
+                    "showStartDateTimeUtc": "2027-01-03T02:50:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 142,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 3"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Werwulf EN Trailer 3",
+            "localRating": "13ans+",
+            "ratingDescription": "Pour personnes 13 ans+. Les moins de 13 ans doivent être accompagnés d'un adulte.",
+            "warnings": [
+              "Violence",
+              "Horreur",
+              "Mise en garde contre la photosensibilité"
+            ],
+            "languageCode": "EN",
+            "language": "Anglais",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/werwulf",
+            "passesAllowed": false,
+            "hasPosterImage": true
+          },
+          {
+            "id": 61923,
+            "presentationType": "Film Presentation",
+            "name": "Santa Claude",
+            "filmUrl": "santa-claude",
+            "isEvent": false,
+            "runtimeInMinutes": 108,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61923_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61923_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61923_768_1024.jpg",
+            "genres": [
+              "Comédie",
+              "Film de famille"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": false,
+                "isDsEnabled": false,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237384&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237384&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237384&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237384&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237384&a=0000000001&l=9195&m=santa-claude&ss=False",
+                    "showtimeShareKey": "v:237384_t:9195_a:0000000001",
+                    "vistaSessionId": 237384,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T21:45:00",
+                    "showStartDateTimeUtc": "2027-01-03T02:45:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 152,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 9"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Santa Claude FR Trailer 1",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [],
+            "languageCode": "FR",
+            "language": "Français",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "FR",
+            "detailPageUrl": "https://www.cineplex.com/Film/santa-claude",
+            "passesAllowed": true,
+            "hasPosterImage": true
+          },
+          {
+            "id": 61282,
+            "presentationType": "Film Presentation",
+            "name": "Mr. Irrelevant",
+            "filmUrl": "mr-irrelevant",
+            "isEvent": false,
+            "runtimeInMinutes": 125,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61282_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61282_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/61282_768_1024.jpg",
+            "genres": [
+              "Drame"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": true,
+                "isDsEnabled": true,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237391&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237391&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237391&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237391&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237391&a=0000000001&l=9195&m=mr-irrelevant&ss=False",
+                    "showtimeShareKey": "v:237391_t:9195_a:0000000001",
+                    "vistaSessionId": 237391,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T12:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T17:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 139,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 2"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237390&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237390&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237390&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237390&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237390&a=0000000001&l=9195&m=mr-irrelevant&ss=False",
+                    "showtimeShareKey": "v:237390_t:9195_a:0000000001",
+                    "vistaSessionId": 237390,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T15:25:00",
+                    "showStartDateTimeUtc": "2027-01-02T20:25:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 138,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 2"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237389&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237389&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237389&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237389&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237389&a=0000000001&l=9195&m=mr-irrelevant&ss=False",
+                    "showtimeShareKey": "v:237389_t:9195_a:0000000001",
+                    "vistaSessionId": 237389,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T18:40:00",
+                    "showStartDateTimeUtc": "2027-01-02T23:40:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 139,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 2"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237388&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237388&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237388&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237388&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237388&a=0000000001&l=9195&m=mr-irrelevant&ss=False",
+                    "showtimeShareKey": "v:237388_t:9195_a:0000000001",
+                    "vistaSessionId": 237388,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T21:30:00",
+                    "showStartDateTimeUtc": "2027-01-03T02:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 139,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 2"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "ref:Mr. Irrelevant EN Trailer 3",
+            "localRating": "G",
+            "ratingDescription": "",
+            "warnings": [],
+            "languageCode": "EN",
+            "language": "Anglais",
+            "subtitleLanguage": "",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/mr-irrelevant",
+            "passesAllowed": false,
+            "hasPosterImage": true
+          },
+          {
+            "id": 62457,
+            "presentationType": "Film Presentation",
+            "name": "KING (Hindi w/e.s.t.)",
+            "filmUrl": "king-hindi-west",
+            "isEvent": false,
+            "runtimeInMinutes": 212,
+            "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/62457_130_193.jpg",
+            "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/62457_320_470.jpg",
+            "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/62457_768_1024.jpg",
+            "genres": [
+              "Films du monde",
+              "Action",
+              "Thriller"
+            ],
+            "experiences": [
+              {
+                "experienceTypes": [
+                  "Regular"
+                ],
+                "order": 2,
+                "isCcEnabled": false,
+                "isDsEnabled": false,
+                "sessions": [
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237376&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237376&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237376&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237376&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237376&a=0000000001&l=9195&m=king-hindi-west&ss=False",
+                    "showtimeShareKey": "v:237376_t:9195_a:0000000001",
+                    "vistaSessionId": 237376,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T15:00:00",
+                    "showStartDateTimeUtc": "2027-01-02T20:00:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 127,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 1"
+                  },
+                  {
+                    "seatMapUrl": "https://www.cineplex.com/fr-Mobile/ticketing/preview?theatreId=9195&showtimeId=237386&dbox=False",
+                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237386&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=237386&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=237386&VISTAHOCategoryCode=0000000001&LocationId=9195&IsSeriesShowtime=False",
+                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=237386&a=0000000001&l=9195&m=king-hindi-west&ss=False",
+                    "showtimeShareKey": "v:237386_t:9195_a:0000000001",
+                    "vistaSessionId": 237386,
+                    "areaCode": "0000000001",
+                    "showStartDateTime": "2027-01-02T19:30:00",
+                    "showStartDateTimeUtc": "2027-01-03T00:30:00Z",
+                    "isInThePast": false,
+                    "isReservedSeating": true,
+                    "isShowtimeEnabledOnline": true,
+                    "seatsRemaining": 127,
+                    "isSoldOut": false,
+                    "auditorium": "Aud # 1"
+                  }
+                ]
+              }
+            ],
+            "brightcoveVideoId": "",
+            "localRating": "13ans+",
+            "ratingDescription": "Pour personnes 13 ans+. Les moins de 13 ans doivent être accompagnés d'un adulte.",
+            "warnings": [
+              "Violence"
+            ],
+            "languageCode": "HI",
+            "language": "Hindi",
+            "subtitleLanguage": "Anglais",
+            "marketLanguageCode": "EN",
+            "detailPageUrl": "https://www.cineplex.com/Film/king-hindi-west",
+            "passesAllowed": true,
+            "hasPosterImage": true
+          }
+        ]
+      }
+    ]
+  }
+]

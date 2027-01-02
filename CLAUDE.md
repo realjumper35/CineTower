@@ -73,7 +73,7 @@ du dépôt. On découpe par valeur d'apprentissage :
   Claude ne donne le code complet qu'après une tentative et sur demande.
   Expliquer les notions de base quand elles bloquent (`this`, `static`, `record`).
 
-### Où on en est (2027-01-01)
+### Où on en est (2027-01-02)
 
 - Étape 1.2 finie : domaine et diff, tous les tests actifs au vert. Dans
   `CalculDiff`, Yohan a écrit `fichesDeLaSemaine`, les nouveautés et les partis ;
@@ -84,9 +84,11 @@ du dépôt. On découpe par valeur d'apprentissage :
 - À reprendre par Yohan quand il veut : expliquer `fichesDejaVues` et la boucle de
   tri ; ne pas confondre les ensembles de calcul (`avant`, `dejaVues`) et ceux du
   `Diff` (`aLAffiche`, `retours`…).
-- **Reprendre ici :** étape 1.3, le port `SourceProgrammation` et l'adaptateur
-  Cineplex (zone B). Il faut d'abord une réponse réelle enregistrée avec Bruno
-  (`sources.md`).
+- Étape 1.3 commencée (zone B) : `ReponseCineplex` (DTO) et `MapperCineplex`,
+  testés sur deux réponses réelles. Yohan doit encore les lire et savoir les
+  expliquer (pourquoi `versFiche` est appelé avant la boucle des `experiences` ?).
+- **Reprendre ici :** le port `SourceProgrammation` et l'appel à Cineplex, qui
+  renvoie une collecte `Reussie` ou `Echouee`.
 
 ## 3. Comment mener la discussion
 

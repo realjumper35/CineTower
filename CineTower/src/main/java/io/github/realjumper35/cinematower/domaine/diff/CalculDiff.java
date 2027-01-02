@@ -41,8 +41,6 @@ public final class CalculDiff {
         Set<Fiche> avant = fichesDeLaSemaine(collecteAvant, semaine.precedente());
         Set<Fiche> maintenant = fichesDeLaSemaine(collecteMaintenant, semaine);
         Set<Fiche> dejaVues = fichesDejaVues(historique, semaine.precedente());
-
-        // Les ponctuelles ont leur propre catégorie : ni nouvelles, ni de retour, ni parties (D-016).
         Set<Fiche> aLAffiche = new HashSet<>();
         Set<Fiche> ponctuelles = new HashSet<>();
         for (Fiche fiche : maintenant) {
@@ -79,8 +77,6 @@ public final class CalculDiff {
      */
     private static Set<Fiche> fichesDejaVues(List<Collecte.Reussie> historique, SemaineCinema semaine) {
         Set<Fiche> dejaVues = new HashSet<>();
-
-        // On remonte le temps, une semaine à chaque tour.
         SemaineCinema ancienneSemaine = semaine;
         for (int i = 0; i < SEMAINES_D_HISTORIQUE; i++) {
             ancienneSemaine = ancienneSemaine.precedente();

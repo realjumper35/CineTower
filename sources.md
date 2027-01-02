@@ -132,6 +132,31 @@ non : **à préciser** (si non envoyé, Q7 = un jour).
 - Aucun identifiant externe (IMDb, TMDB) ni date de sortie dans cette réponse.
 - `startDate` : date locale sans décalage (`2026-10-10T00:00:00`).
 
+### Constats de `/showtimes`, cinéma 9195 (réponse réelle, collée par Yohan le 2027-01-01)
+
+Enregistrée dans `CineTower/src/test/resources/cineplex/showtimes-9195-un-jour.json`.
+
+- **Un seul jour** dans `dates[]` (2027-01-02), 10 fiches, 40 séances.
+  `showDate` valait 2027-01-02 dans l'environnement Bruno, ce qui lève
+  Q7 : avec `date`, un seul jour (requête Bruno 04, confirmé par Yohan).
+- Premier `subtitleLanguage` rempli vu dans `/showtimes` : « KING (Hindi
+  w/e.s.t.) » 62457, `language` « Hindi », `subtitleLanguage` « Anglais ».
+- Le nom du cinéma est dans la réponse (`theatre`).
+- Écart de 5 h entre heure locale et UTC (heure normale de l'Est), contre 4 h en
+  octobre : `showStartDateTimeUtc` suit bien le changement d'heure.
+- Aucune fiche `isEvent: true` : ce cas reste sans exemple réel.
+
+**Sans `date` (requête Bruno 05), le même jour** : `showtimes-9195.json`, 11
+fiches, 158 séances.
+- `dates[]` : du 2 au 7 janvier, puis le **18 janvier**. Les jours ne se suivent
+  pas forcément ; la fin de la liste ne dit pas que la semaine est complète (Q10).
+- Semaine du 8 au 14 : rien de publié le samedi 2 (le 19 décembre, cinq
+  nouveautés l'étaient déjà pour S+1).
+- « Maudits Français » 61834 : une seule séance, le 18, mais `isEvent: false`.
+  Pour D-016, ce n'est pas une ponctuelle : il sera « nouveau », puis « parti ».
+- Le 2 janvier est identique dans les deux réponses (mêmes `vistaSessionId`).
+- `localRating`, `ratingDescription` et `warnings` peuvent valoir `null`.
+
 ### Constats de `GET /showtimes?language=fr&locationId=9195` (réponse réelle, Carrefour Angrignon, collée par Yohan le 2026-12-19)
 
 Requête Bruno avec `showDate` = 2026-12-17 dans l'environnement. Envoi effectif
@@ -476,7 +501,7 @@ Constats de la page de programmation (2026-09-29) :
 | Q4 | `ETag` / `304` pris en charge ? | Bruno 06 juste après 04 |
 | Q5 | Forme du 401 : clé absente et clé invalide se distinguent-elles ? | Bruno 07 → 08 |
 | Q6 | `showStartDateTime` contient-il un décalage horaire ? | **En grande partie levée (2026-10-09)** : non, mais `showStartDateTimeUtc` donne l'instant. Reste : Bruno 04 sur Vancouver (1422) pour confirmer le champ UTC hors du fuseau de l'Est |
-| Q7 | Combien de jours par appel `/showtimes` sans date ? | **En partie levée (2026-12-19)** : 13 jours à partir du jour courant, séances commencées retirées. Reste : `date` était-il envoyé ? (Timeline de Bruno). Hypothèse **à vérifier** : avec `date`, un jour ; sans, la fenêtre |
+| Q7 | Combien de jours par appel `/showtimes` sans date ? | **Levée (2027-01-01)** : avec `date`, un seul jour ; sans, tous les jours publiés, parfois avec des trous (2 au 7 janvier, puis le 18) |
 | Q8 | Comment Landmark expose-t-il ses séances ? | **Levée (2026-10-09)** : API JSON `movieapi…/movies/22/<cinéma>` (et copie dans le HTML), heure locale sans fuseau. Restent : stabilité des `Scheduleid`, `FilmId` d'un cinéma à l'autre, lien `/booking` depuis un courriel, conditions d'utilisation |
 | Q16 | Landmark accepte-t-il un accès automatisé ? | **Techniquement levée (2026-10-09)** : `curl` → 403 Akamai ; Bruno (`bruno-runtime/4.2.1`) → 200 ; `HttpClient` du JDK avec `CinemaTower/0.1` → 200. Restent : 1) lire les conditions d'utilisation du site (bloquant avant toute collecte planifiée) ; 2) écrire à Landmark (guestservices@landmarkcinemas.com), recommandé, non bloquant. Landmark n'est pas dans l'étape 1 |
 | Q9 | `perfix` de la Cinémathèque stable dans le temps ? | Relever les liens deux jours de suite |

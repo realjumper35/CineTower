@@ -174,7 +174,7 @@
         <mxCell id="e11" value="préfixe de la source ajouté" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c9" target="c10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="c12" value="&lt;b&gt;nom&lt;/b&gt; : donnée de référence, pas dans cette réponse" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;rounded=0;align=left;spacingLeft=10;fontSize=12;fontColor=#1A1A1A;fillColor=#EDF6EB;strokeColor=#82B366;" vertex="1" parent="1">
+        <mxCell id="c12" value="&lt;b&gt;nom&lt;/b&gt; : donnée de référence chez nous (aussi dans « theatre »)" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;rounded=0;align=left;spacingLeft=10;fontSize=12;fontColor=#1A1A1A;fillColor=#EDF6EB;strokeColor=#82B366;" vertex="1" parent="1">
           <mxGeometry x="940" y="186" width="500" height="28" as="geometry" />
         </mxCell>
         <mxCell id="c13" value="&lt;b&gt;fuseau&lt;/b&gt; : America/Toronto, donnée de référence chez nous" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;rounded=0;align=left;spacingLeft=10;fontSize=12;fontColor=#1A1A1A;fillColor=#EDF6EB;strokeColor=#82B366;" vertex="1" parent="1">
