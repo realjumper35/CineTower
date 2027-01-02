@@ -17,8 +17,6 @@ public record Seance(
         if (debut == null) {
             throw new IllegalArgumentException("Une séance doit avoir un début");
         }
-
-        // À FAIRE 2 : refuser une fiche absente, puis un lienReservation null.
         if (fiche == null) {
             throw new IllegalArgumentException("Une séance doit avoir une fiche");
         }

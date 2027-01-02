@@ -73,17 +73,20 @@ du dépôt. On découpe par valeur d'apprentissage :
   Claude ne donne le code complet qu'après une tentative et sur demande.
   Expliquer les notions de base quand elles bloquent (`this`, `static`, `record`).
 
-### Où on en est (2026-12-31)
+### Où on en est (2027-01-01)
 
-- Étape 1.2, presque finie. Écrites par Yohan sur une base préparée : `Cinema`,
-  `Version`, `Fiche`, `Seance`, `Collecte`. `SemaineCinema` : en grande partie par
-  Claude. `Diff` : par Claude. Chaque classe a ses tests.
-- **Reprendre ici :** `CalculDiff`, trois « À FAIRE », un à la fois, en commençant
-  par `fichesDe`. Sept tests de `CalculDiffTest` sont rouges d'ici là, c'est voulu.
-- À reprendre par Yohan quand il veut : vider `SemaineCinema.contient`, la réécrire
-  sans regarder, puis l'expliquer.
-- Ensuite : étape 1.3, le port `SourceProgrammation` et l'adaptateur Cineplex
-  (zone B). Il faut une réponse réelle enregistrée avec Bruno (`sources.md`).
+- Étape 1.2 finie : domaine et diff, tous les tests actifs au vert. Dans
+  `CalculDiff`, Yohan a écrit `fichesDeLaSemaine`, les nouveautés et les partis ;
+  Claude a écrit, à sa demande, les retours (D-017) et le tri des ponctuelles
+  (D-016).
+- Un test reste désactivé : les avant-premières, règle « En attente » jusqu'aux
+  mesures des collectes quotidiennes.
+- À reprendre par Yohan quand il veut : expliquer `fichesDejaVues` et la boucle de
+  tri ; ne pas confondre les ensembles de calcul (`avant`, `dejaVues`) et ceux du
+  `Diff` (`aLAffiche`, `retours`…).
+- **Reprendre ici :** étape 1.3, le port `SourceProgrammation` et l'adaptateur
+  Cineplex (zone B). Il faut d'abord une réponse réelle enregistrée avec Bruno
+  (`sources.md`).
 
 ## 3. Comment mener la discussion
 

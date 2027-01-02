@@ -446,6 +446,20 @@ Constats de la page de programmation (2026-09-29) :
 - Projections ponctuelles : « entrée/sortie d'affiche » n'a pas le même sens que
   chez Cineplex.
 - Une grille PDF mensuelle est aussi publiée.
+- Grille du 28 décembre au 10 janvier, relevée par Yohan (captures d'écran,
+  2027-01-01) :
+  - Il y a des films **récurrents**, à raison d'une à trois séances par semaine.
+    Présents sur trois semaines cinéma de suite : Le Noël d'Ernest et Célestine,
+    Minotaure, Nuisance Bear, Autofiction, Marie Madeleine.
+  - D'autres n'ont qu'une séance dans la grille : F for Fake, Mysterious Skin,
+    Ikiru, Prélude et fugues. Deux semaines ne prouvent pas qu'ils soient uniques.
+  - Des films **sautent une semaine** : Le corset et Le voyage de Chihiro passent
+    le 30 décembre puis le 10 janvier, rien du 1er au 7. Le diff les annoncerait
+    « parti », puis « nouveau ».
+  - Version dans le titre : STF, STA, VF. Elle manque sur les dates passées
+    (« Minotaure » le 30 décembre, « Minotaure (STF) » le 3 janvier) : ne pas
+    construire l'identité de la fiche sur le titre affiché.
+  - Étiquettes libres : « Complet », « Dernière chance », « En présence de… ».
 - À faire avant toute extraction : lire les conditions du site et `robots.txt`, et
   écrire à la Cinémathèque pour demander un flux de programmation.
 

@@ -2,6 +2,7 @@ package io.github.realjumper35.cinematower.domaine;
 
 import java.time.Instant;
 import java.util.List;
+
 public sealed interface Collecte {
 
     Cinema cinema();

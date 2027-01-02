@@ -216,6 +216,31 @@ celle qui la remplace.
 - Exclut : Angular ou un autre framework front ; JTE ; une application iOS ou
   Android. HTMX reste possible plus tard, en complément.
 
+**D-016 — Les fiches ponctuelles forment une catégorie à part du diff.** _(2027-01-01, idée de Yohan)_
+- Une fiche ponctuelle n'est ni « à l'affiche », ni « nouvelle », ni « de
+  retour », ni « partie » : elle a sa propre section dans le bloc du cinéma
+  (nom à choisir à l'étape 1.6). Complète la structure de D-008.
+- Raison : un opéra d'un soir est un événement à signaler, pas un mouvement de
+  l'affiche ; « Parti : Macbeth (Met Opera) » le lendemain est du bruit.
+  L'adaptateur dit ce qui est ponctuel chez sa source (Cineplex : `isEvent`) ;
+  le domaine applique la règle (D-002).
+- Exclut : une fiche ponctuelle dans deux sections, ou dans « Nouveau partout ».
+- À revoir avec l'adaptateur de la Cinémathèque : au départ, toutes ses fiches
+  sont ponctuelles, donc « de retour » (D-017) n'y sert pas encore. Elle a
+  pourtant des films récurrents (`sources.md`, 2027-01-01).
+
+**D-017 — Une fiche absente la semaine d'avant, mais vue peu avant, est « de retour », pas « nouvelle ».** _(2027-01-01, idée de Yohan)_
+- Raison : un film peut sauter une semaine, comme Le corset (Cinémathèque), passé
+  le 30 décembre puis le 10 janvier ; l'annoncer « nouveau » serait faux. Même règle pour tous les cinémas, sans type
+  de cinéma. « Peu avant » = les quatre semaines qui précèdent la semaine
+  d'avant ; au-delà, une reprise redevient une nouveauté. Ce chiffre est un
+  choix de départ, à ajuster avec les collectes réelles. L'historique vient des
+  collectes conservées (D-011) : rien à ajouter au schéma.
+- Exclut : une fiche à la fois « nouvelle » et « de retour » ; un retour dans
+  « Nouveau partout » (D-008).
+- Limite : sans historique (premières semaines, collectes échouées), un retour
+  est annoncé « nouveau ».
+
 ---
 
 ## En attente
@@ -285,11 +310,6 @@ tranchées ; on les promeut en `D-NNN` au moment de la validation.
   ce sont des relations à la langue d'origine de l'œuvre, que la source ne
   donne pas (TMDB `original_language`, plus tard). Le titre de la source, affiché
   tel quel, porte déjà la mention de version pour l'abonné.
-- **Fiches ponctuelles hors de « Parti »** (proposition du 2026-10-09) : une
-  fiche marquée ponctuelle par la source (Cineplex `isEvent` : opéra,
-  concert ; Cinémathèque : toute la programmation) n'apparaît jamais dans
-  « Parti ». Raison : « Parti : Macbeth (Met Opera) » le lendemain d'une
-  projection unique est du bruit. À trancher avec le diff (étape 2).
 - **Fuseau du cinéma = donnée de référence chez nous** (proposition du
   2026-10-09, après Landmark) : chaque cinéma a un fuseau IANA saisi ou
   dérivé de ses coordonnées, jamais de la province. Raison : Landmark ne
